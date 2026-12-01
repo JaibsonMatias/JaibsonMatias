@@ -31,6 +31,32 @@ Atualmente moro em São Paulo, Brasil, e sigo estudando boas práticas de desenv
 
 **Também estudando:** React, TypeScript, PostgreSQL, Java e Flutter.
 
+### Badges de tecnologias
+
+<p>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"></a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"></a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"></a>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
+</p>
+
+## Estatísticas do GitHub
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=JaibsonMatias&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Jaibson Matias">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaibsonMatias&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Principais linguagens usadas por Jaibson Matias">
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=JaibsonMatias&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Jaibson Matias">
+</p>
+
+> Os cards de estatísticas são gerados por serviços externos e podem levar alguns minutos para refletir novas contribuições.
+
 ## Projetos selecionados
 
 | Projeto | O que demonstra | Tecnologias |
