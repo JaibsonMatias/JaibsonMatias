@@ -47,7 +47,7 @@
 
 ## Projetos online
 
-- [Cartão digital profissional](https://cardigitaljaibson.netlify.app/) — página responsiva com contato rápido, WhatsApp, QR Code e links profissionais.
+- [Cartão digital profissional](https://cardigitaljaibson.netlify.app/) · [código no GitHub](https://github.com/JaibsonMatias/cardigital) — página responsiva com contato rápido, WhatsApp, QR Code e links profissionais.
 - [Site profissional](https://jaibsonmat.netlify.app/) — apresentação de experiência, competências e trajetória em Trade Marketing.
 
 ## Contato
