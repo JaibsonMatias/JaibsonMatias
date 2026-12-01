@@ -47,15 +47,15 @@ Atualmente moro em São Paulo, Brasil, e sigo estudando boas práticas de desenv
 ## Estatísticas do GitHub
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=JaibsonMatias&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Jaibson Matias">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaibsonMatias&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Principais linguagens usadas por Jaibson Matias">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaibsonMatias&theme=tokyonight" alt="Estatísticas do GitHub de Jaibson Matias">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaibsonMatias&theme=tokyonight" alt="Linguagens dos repositórios de Jaibson Matias">
 </p>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=JaibsonMatias&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Jaibson Matias">
 </p>
 
-> Os cards de estatísticas são gerados por serviços externos e podem levar alguns minutos para refletir novas contribuições.
+> Os cards são gerados por um serviço externo e podem levar alguns minutos para refletir novas contribuições.
 
 ## Projetos selecionados
 
