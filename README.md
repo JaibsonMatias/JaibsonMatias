@@ -39,7 +39,7 @@
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [Portfólio](https://github.com/JaibsonMatias/Portifolio) | Site pessoal responsivo com apresentação, habilidades e projetos. | HTML, CSS e JavaScript |
+| [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [Site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, experiência e competências. | HTML, CSS e JavaScript |
 | [Jogo da velha](https://github.com/JaibsonMatias/Jogo-da-velha) | Aplicação web com servidor Express e estrutura de persistência com Prisma. | Node.js, Express e Prisma |
 | [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar a criação de telas de cadastro. | Python e Tkinter |
 | [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Consulta de cotação de moedas por meio de uma API externa. | Python e PySimpleGUI |
