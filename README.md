@@ -45,6 +45,11 @@
 | [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Consulta de cotação de moedas por meio de uma API externa. | Python e PySimpleGUI |
 | [Cadastro em C](https://github.com/JaibsonMatias/Cadastro_em_C) | Exercício de lógica com cadastro, listagem e pesquisa de dados. | C |
 
+## Projetos online
+
+- [Cartão digital profissional](https://cardigitaljaibson.netlify.app/) — página responsiva com contato rápido, WhatsApp, QR Code e links profissionais.
+- [Site profissional](https://jaibsonmat.netlify.app/) — apresentação de experiência, competências e trajetória em Trade Marketing.
+
 ## Contato
 
 - E-mail: [matiasjaibson@outlook.com](mailto:matiasjaibson@outlook.com)
