@@ -15,24 +15,29 @@ jobs:
     name: Gerar métricas do perfil
     runs-on: ubuntu-latest
     steps:
-      - name: Gerar métricas e gráficos
-        uses: lowlighter/metrics@latest
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: JaibsonMatias
-          template: classic
-          filename: github-metrics.svg
-          base: header, activity, community, repositories
-          config_timezone: America/Sao_Paulo
-          config_display: large
-          config_octicon: true
-          plugin_languages: yes
-          plugin_languages_ignored: html, css
-          plugin_languages_details: percentage, lines, bytes-size
-          plugin_languages_limit: 8
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: classic
+          python-version: "3.12"
+
+      - name: Gerar calendário e métricas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_metrics.py
+
+      - name: Publicar SVG atualizado
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nas métricas."
+          else
+            git commit -m "chore(metrics): atualiza gráficos do perfil"
+            git push
+          fi

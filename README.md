@@ -57,6 +57,12 @@ Atualmente moro em São Paulo, Brasil, e sigo estudando boas práticas de desenv
 
 > Os cards são gerados por um serviço externo e podem levar alguns minutos para refletir novas contribuições.
 
+### Gráfico personalizado de atividade
+
+![Métricas de contribuição, calendário anual, linguagens e atividade recente](./github-metrics.svg)
+
+Este gráfico é atualizado diariamente por uma GitHub Action, usando dados públicos do perfil e sendo versionado diretamente neste repositório.
+
 ## Projetos selecionados
 
 | Projeto | O que demonstra | Tecnologias |
