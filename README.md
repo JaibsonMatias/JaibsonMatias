@@ -44,6 +44,7 @@
 | [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar a criação de telas de cadastro. | Python e Tkinter |
 | [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Consulta de cotação de moedas por meio de uma API externa. | Python e PySimpleGUI |
 | [Cadastro em C](https://github.com/JaibsonMatias/Cadastro_em_C) | Exercício de lógica com cadastro, listagem e pesquisa de dados. | C |
+| [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Ferramenta web para analisar históricos informados e gerar combinações de estudo. | HTML, CSS e JavaScript |
 
 ## Projetos online
 
