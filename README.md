@@ -1,58 +1,57 @@
 <h1 align="center">Olá, eu sou Jaibson Bezerra Matias</h1>
 
 <p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor web em formação.
+  <strong>Desenvolvedor web em formação · Análise e Desenvolvimento de Sistemas</strong>
 </p>
 
 <p align="center">
-  Tenho interesse em desenvolvimento full stack, interfaces web e automação de soluções com Python, JavaScript, Node.js e C.
+  Construo aplicações web, interfaces responsivas e projetos de estudo com foco em evolução prática, organização de código e entrega online.
 </p>
 
 <p align="center">
-  <a href="https://github.com/JaibsonMatias"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/jaibson-matias/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:matiasjaibson@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://jaibsonmat.netlify.app/"><img src="https://img.shields.io/badge/Portfólio-online-0A66C2?style=for-the-badge" alt="Portfólio online"></a>
+  <a href="https://cardigitaljaibson.netlify.app/"><img src="https://img.shields.io/badge/Cartão%20digital-online-111827?style=for-the-badge" alt="Cartão digital online"></a>
+  <a href="https://www.linkedin.com/in/jaibson-matias/"><img src="https://img.shields.io/badge/LinkedIn-perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:matiasjaibson@outlook.com"><img src="https://img.shields.io/badge/E--mail-contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
 ## Sobre mim
 
-- Atualmente estudo Análise e Desenvolvimento de Sistemas e tecnologias de desenvolvimento full stack.
-- Gosto de criar páginas web, aplicações simples e projetos para praticar lógica de programação.
-- Moro em São Paulo, Brasil.
-- Estou buscando evoluir continuamente em boas práticas, banco de dados, APIs e deploy.
+Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor web em formação. Tenho interesse em oportunidades de estágio e posições júnior nas áreas de desenvolvimento web, front-end e full stack.
 
-## Tecnologias
+Minha experiência prática inclui criação de páginas responsivas, aplicações com Python, projetos em PHP e C, consumo de APIs, organização de dados e desenvolvimento de uma aplicação full stack com Node.js, Prisma e MySQL. Também tenho experiência profissional anterior em Trade Marketing, o que fortalece minha comunicação, organização e visão orientada a resultados.
 
-### Uso em projetos
+Atualmente moro em São Paulo, Brasil, e sigo estudando boas práticas de desenvolvimento, bancos de dados, APIs, testes e deploy.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,c,git" alt="HTML, CSS, JavaScript, Node.js, Python, C e Git">
-</p>
-
-### Estudando e explorando
+## Stack e ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,typescript,mysql,postgres,java,php,flutter" alt="React, TypeScript, MySQL, PostgreSQL, Java, PHP e Flutter">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,php,c,mysql,git,github" alt="HTML, CSS, JavaScript, Node.js, Python, PHP, C, MySQL, Git e GitHub">
 </p>
 
-## Projetos em destaque
+**Também estudando:** React, TypeScript, PostgreSQL, Java e Flutter.
 
-| Projeto | Descrição | Tecnologias |
+## Projetos selecionados
+
+| Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [Site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, experiência e competências. | HTML, CSS e JavaScript |
-| [Jogo da velha](https://github.com/JaibsonMatias/Jogo-da-velha) | Aplicação web com servidor Express e estrutura de persistência com Prisma. | Node.js, Express e Prisma |
-| [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar a criação de telas de cadastro. | Python e Tkinter |
-| [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Consulta de cotação de moedas por meio de uma API externa. | Python e PySimpleGUI |
-| [Cadastro em C](https://github.com/JaibsonMatias/Cadastro_em_C) | Exercício de lógica com cadastro, listagem e pesquisa de dados. | C |
-| [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Ferramenta web para analisar históricos informados e gerar combinações de estudo. | HTML, CSS e JavaScript |
+| [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
+| [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
+| [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
+| [Jogo da velha](https://github.com/JaibsonMatias/Jogo-da-velha) | Aplicação full stack com servidor, persistência e estrutura de banco de dados. | Node.js, Express, Prisma e MySQL |
+| [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Aplicação que consulta cotações por meio de uma API externa. | Python e PySimpleGUI |
+| [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar telas de cadastro e organização de fluxo. | Python e Tkinter |
 
-## Projetos online
+## Como trabalho
 
-- [Cartão digital profissional](https://cardigitaljaibson.netlify.app/) · [código no GitHub](https://github.com/JaibsonMatias/cardigital) — página responsiva com contato rápido, WhatsApp, QR Code e links profissionais.
-- [Site profissional](https://jaibsonmat.netlify.app/) — apresentação de experiência, competências e trajetória em Trade Marketing.
+- Transformo requisitos simples em interfaces funcionais e responsivas.
+- Organizo projetos com README, instruções de execução e commits claros.
+- Aprendo construindo, testando e publicando projetos reais.
+- Tenho interesse em colaborar, receber feedback e evoluir com uma equipe de desenvolvimento.
 
 ## Contato
 
-- E-mail: [matiasjaibson@outlook.com](mailto:matiasjaibson@outlook.com)
-- LinkedIn: [linkedin.com/in/jaibson-matias](https://www.linkedin.com/in/jaibson-matias/)
-- GitHub: [github.com/JaibsonMatias](https://github.com/JaibsonMatias)
+- **Portfólio:** [jaibsonmat.netlify.app](https://jaibsonmat.netlify.app/)
+- **LinkedIn:** [linkedin.com/in/jaibson-matias](https://www.linkedin.com/in/jaibson-matias/)
+- **E-mail:** [matiasjaibson@outlook.com](mailto:matiasjaibson@outlook.com)
+- **GitHub:** [github.com/JaibsonMatias](https://github.com/JaibsonMatias)
