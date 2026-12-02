@@ -1,0 +1,71 @@
+name: GitHub profile security audit
+
+on:
+  schedule:
+    - cron: "23 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      apply_security:
+        description: "Ativar Secret Scanning e Push Protection quando o token tiver permissão"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: github-profile-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    name: Audit all repositories
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Audit account and apply safe security settings
+        env:
+          GH_AUDIT_TOKEN: ${{ secrets.GH_AUDIT_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: JaibsonMatias
+        run: |
+          set -euo pipefail
+          args=(--output github-audit-report.md --json-output github-audit-report.json)
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.apply_security }}" == "true" ]]; then
+            args+=(--apply-security)
+          fi
+          python scripts/github_profile_audit.py "${args[@]}"
+
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: github-profile-audit-${{ github.run_id }}
+          path: |
+            github-audit-report.md
+            github-audit-report.json
+          retention-days: 90
+
+      - name: Open or update one tracking issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if ! grep -q 'findings=True' /dev/null 2>/dev/null && grep -q '^## Achados' github-audit-report.md; then
+            if ! grep -q 'Nenhuma lacuna' github-audit-report.md; then
+              open=$(gh issue list --state open --search '[github-audit] in:title' --json number --jq '.[0].number // empty')
+              if [[ -n "$open" ]]; then
+                gh issue comment "$open" --body-file github-audit-report.md
+              else
+                gh issue create --title "[github-audit] revisão semanal" --body-file github-audit-report.md --label automated 2>/dev/null || gh issue create --title "[github-audit] revisão semanal" --body-file github-audit-report.md
+              fi
+            fi
+          fi

@@ -1,0 +1,10 @@
+name: Repository audit
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  audit:
+    uses: JaibsonMatias/JaibsonMatias/.github/workflows/repository-audit-reusable.yml@main

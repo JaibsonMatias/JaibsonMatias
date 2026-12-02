@@ -1,0 +1,62 @@
+name: Reusable repository audit
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Audit repository changes
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Detect changes and sensitive files
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == "pull_request" && -n "$PR_BASE_SHA" ]]; then
+            BASE_SHA="$PR_BASE_SHA"
+          elif [[ "$BEFORE_SHA" =~ ^[0]+$ || -z "$BEFORE_SHA" ]]; then
+            BASE_SHA="$(git rev-parse HEAD^ 2>/dev/null || true)"
+          else
+            BASE_SHA="$BEFORE_SHA"
+          fi
+          if [[ -n "$BASE_SHA" ]] && git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
+            git diff --check "$BASE_SHA" "$CURRENT_SHA"
+            git diff --name-status "$BASE_SHA" "$CURRENT_SHA" | tee audit-changes.txt
+            changed=$(git diff --name-only "$BASE_SHA" "$CURRENT_SHA" || true)
+          else
+            git ls-files | sed 's/^/A\t/' | tee audit-changes.txt
+            changed="$(git ls-files)"
+          fi
+          {
+            echo "## Auditoria de mudanças"
+            echo
+            echo "Evento: $EVENT_NAME"
+            echo
+            echo '### Diretórios afetados/criados'
+            printf '%s\n' "$changed" | awk -F/ 'NF > 1 {print $1}' | sort -u | sed 's/^/- `/' | sed 's/$/`/'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if printf '%s\n' "$changed" | grep -Eiq '(^|/)(\.env($|\.)|.*\.(pem|key|p12|pfx)$)|(^|/)(id_rsa|credentials\.json)$'; then
+            echo 'Arquivo potencialmente sensível detectado na alteração.' >&2
+            exit 1
+          fi
+          test -s README.md
+
+      - name: Upload audit evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-audit-${{ github.run_id }}
+          path: audit-changes.txt
+          retention-days: 30
