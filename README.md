@@ -22,6 +22,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ### Front-end
 <p><img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind" alt="HTML, CSS, JavaScript, React, Next.js, TypeScript e Tailwind CSS"></p>
+
 - **Next.js 16 e React 19:** desenvolvimento de aplicações web e interfaces.
 - **TypeScript 5 e JavaScript:** tipagem, lógica e integração com serviços.
 - **Tailwind CSS 4:** estilização e construção de layouts responsivos.
@@ -29,6 +30,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ### Back-end
 <p><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,c" alt="Java, Spring Boot, Node.js, Express, Python, PHP e C"></p>
+
 - **Java e Spring Boot 3:** construção de APIs REST.
 - **Spring Data JPA e Hibernate:** persistência e mapeamento objeto-relacional.
 - **Spring Security e JWT:** autenticação e controle de acesso.
@@ -40,11 +42,13 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ### Bancos de dados
 <p><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL e MySQL"></p>
+
 - **PostgreSQL:** banco relacional utilizado na API de gestão da loja.
 - **MySQL:** utilizado em projetos com Node.js e Prisma.
 
 ### Qualidade, testes e ferramentas
 <p><img src="https://skillicons.dev/icons?i=git,github,maven" alt="Git, GitHub e Maven"></p>
+
 - **Testes no front-end:** Node.js Test Runner e relatórios de cobertura.
 - **Testes no back-end:** Spring Boot Test e Testcontainers para testes com PostgreSQL.
 - **Cobertura de testes:** JaCoCo.
