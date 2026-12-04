@@ -1,12 +1,7 @@
 <h1 align="center">Olá, eu sou Jaibson Bezerra Matias</h1>
 
-<p align="center">
-  <strong>Desenvolvedor web em formação · Análise e Desenvolvimento de Sistemas</strong>
-</p>
-
-<p align="center">
-  Construo aplicações web, interfaces responsivas e projetos de estudo com foco em evolução prática, organização de código e entrega online.
-</p>
+<p align="center"><strong>Desenvolvedor web em formação · Análise e Desenvolvimento de Sistemas</strong></p>
+<p align="center">Desenvolvo aplicações web e soluções full stack, com foco em APIs REST, interfaces responsivas, integração de sistemas, qualidade de código e evolução contínua.</p>
 
 <p align="center">
   <a href="https://jaibsonmat.netlify.app/"><img src="https://img.shields.io/badge/Portfólio-online-0A66C2?style=for-the-badge" alt="Portfólio online"></a>
@@ -17,66 +12,54 @@
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor web em formação. Tenho interesse em oportunidades de estágio e posições júnior nas áreas de desenvolvimento web, front-end e full stack.
+Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor web em formação. Tenho interesse em oportunidades de estágio e posições júnior nas áreas de desenvolvimento web, back-end e full stack.
 
-Minha experiência prática inclui criação de páginas responsivas, aplicações com Python, projetos em PHP e C, consumo de APIs, organização de dados e desenvolvimento de aplicações full stack com Node.js, Prisma e MySQL. Nos projetos mais recentes, também desenvolvi um dashboard em Next.js/React/TypeScript e uma API REST em Java/Spring Boot com PostgreSQL, JPA e autenticação JWT. Também tenho experiência profissional anterior em Trade Marketing, o que fortalece minha comunicação, organização e visão orientada a resultados.
+Minha experiência prática inclui criação de interfaces responsivas, aplicações com Python, projetos em PHP e C, consumo e desenvolvimento de APIs e aplicações full stack. Nos projetos mais recentes, venho trabalhando com uma API REST em Java e Spring Boot integrada a PostgreSQL e um dashboard em Next.js, React e TypeScript. Essa experiência envolve autenticação e autorização, persistência de dados, validação, gestão de estoque e vendas, relatórios, testes e integração entre aplicações.
 
-Atualmente moro em São Paulo, Brasil, e sigo estudando boas práticas de desenvolvimento, bancos de dados, APIs, testes e deploy.
+Também tenho experiência profissional anterior em Trade Marketing, que contribui para minha comunicação, organização e visão orientada a resultados. Atualmente moro em São Paulo, Brasil, e sigo aprimorando minhas práticas de desenvolvimento, arquitetura, testes e entrega de software.
 
 ## Stack e ferramentas
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind,nodejs,java,spring,python,php,c,postgres,mysql,git,github" alt="HTML, CSS, JavaScript, React, Next.js, TypeScript, Tailwind CSS, Node.js, Java, Spring Boot, Python, PHP, C, PostgreSQL, MySQL, Git e GitHub">
-</p>
+### Front-end
+<p><img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind" alt="HTML, CSS, JavaScript, React, Next.js, TypeScript e Tailwind CSS"></p>
+- **Next.js 16 e React 19:** desenvolvimento de aplicações web e interfaces.
+- **TypeScript 5 e JavaScript:** tipagem, lógica e integração com serviços.
+- **Tailwind CSS 4:** estilização e construção de layouts responsivos.
+- **Recharts 3:** gráficos e visualização de indicadores em dashboards.
 
-**Backend e dados em projetos:** Java, Spring Boot, Spring Security, JWT, JPA, Maven, Node.js, Express, Prisma, PostgreSQL e MySQL.
+### Back-end
+<p><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,c" alt="Java, Spring Boot, Node.js, Express, Python, PHP e C"></p>
+- **Java e Spring Boot 3:** construção de APIs REST.
+- **Spring Data JPA e Hibernate:** persistência e mapeamento objeto-relacional.
+- **Spring Security e JWT:** autenticação e controle de acesso.
+- **Maven:** gerenciamento de dependências e build.
+- **Springdoc OpenAPI:** documentação de APIs.
+- **Apache POI:** geração de relatórios e exportação para Excel.
+- **Node.js, Express e Prisma:** desenvolvimento de aplicações e serviços.
+- **Python, PHP e C:** projetos de estudo e aplicações.
 
-**Também estudando:** Flutter, testes automatizados avançados, arquitetura de software e práticas de deploy.
+### Bancos de dados
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL e MySQL"></p>
+- **PostgreSQL:** banco relacional utilizado na API de gestão da loja.
+- **MySQL:** utilizado em projetos com Node.js e Prisma.
 
-### Badges de tecnologias
-
-<p>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"></a>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"></a>
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js"></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"></a>
-  <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"></a>
-  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
-  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"></a>
-  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"></a>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
-</p>
-
-## Estatísticas do GitHub
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaibsonMatias&theme=tokyonight" alt="Estatísticas do GitHub de Jaibson Matias">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaibsonMatias&theme=tokyonight" alt="Linguagens dos repositórios de Jaibson Matias">
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=JaibsonMatias&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Jaibson Matias">
-</p>
-
-> Os cards são gerados por um serviço externo e podem levar alguns minutos para refletir novas contribuições.
-
-### Gráfico personalizado de atividade
-
-![Métricas de contribuição, calendário anual, linguagens e atividade recente](./github-metrics.svg)
-
-Este gráfico é atualizado diariamente por uma GitHub Action, usando dados públicos do perfil e sendo versionado diretamente neste repositório.
+### Qualidade, testes e ferramentas
+<p><img src="https://skillicons.dev/icons?i=git,github,maven" alt="Git, GitHub e Maven"></p>
+- **Testes no front-end:** Node.js Test Runner e relatórios de cobertura.
+- **Testes no back-end:** Spring Boot Test e Testcontainers para testes com PostgreSQL.
+- **Cobertura de testes:** JaCoCo.
+- **Qualidade de código:** ESLint.
+- **Migrações de banco:** Flyway.
+- **Observabilidade:** Spring Boot Actuator e integração com Sentry nos projetos.
+- **Versionamento e colaboração:** Git, GitHub, branches e Pull Requests.
+- **Automação:** GitHub Actions para atualização das métricas do perfil.
 
 ## Projetos selecionados
 
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard protegido por JWT para vendas, produtos, estoque e relatórios. | Next.js, React, TypeScript, Tailwind CSS |
-| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST com autenticação, validação, uploads, relatórios e persistência relacional. | Java, Spring Boot, Spring Security, JPA, PostgreSQL |
+| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios. Inclui gráficos, formulários, integração com API e testes de serviços. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Recharts, Sentry |
+| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação, validação, upload de imagens, documentação e exportação de relatórios. | Java, Spring Boot 3, Spring Security, JWT, JPA, PostgreSQL, Flyway, Apache POI |
 | [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
 | [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
 | [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
@@ -84,15 +67,42 @@ Este gráfico é atualizado diariamente por uma GitHub Action, usando dados púb
 | [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Aplicação que consulta cotações por meio de uma API externa. | Python e PySimpleGUI |
 | [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar telas de cadastro e organização de fluxo. | Python e Tkinter |
 
-## Como trabalho
+## Práticas de desenvolvimento
+- Desenvolvimento e integração de APIs REST.
+- Organização de aplicações em camadas e separação de responsabilidades.
+- Autenticação, autorização e validação de dados.
+- Integração entre front-end, back-end e banco de dados relacional.
+- Testes automatizados e acompanhamento de cobertura.
+- Versionamento com Git, branches e Pull Requests.
+- Documentação técnica e manutenção de projetos.
 
-- Transformo requisitos simples em interfaces funcionais e responsivas.
-- Organizo projetos com README, instruções de execução e commits claros.
-- Aprendo construindo, testando e publicando projetos reais.
+## Atualmente estudando
+
+Aprofundamento em arquitetura de software, qualidade e automação de testes, segurança de aplicações, observabilidade e boas práticas de deploy. Também estudo Flutter.
+
+## Estatísticas do GitHub
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaibsonMatias&theme=tokyonight" alt="Estatísticas do GitHub de Jaibson Matias">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaibsonMatias&theme=tokyonight" alt="Linguagens dos repositórios de Jaibson Matias">
+</p>
+<p><img src="https://streak-stats.demolab.com?user=JaibsonMatias&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Jaibson Matias"></p>
+
+> Os cards são gerados por serviços externos e podem levar alguns minutos para refletir novas contribuições.
+
+### Gráfico personalizado de atividade
+
+![Métricas de contribuição, calendário anual, linguagens e atividade recente](./github-metrics.svg)
+
+Este gráfico é atualizado diariamente por uma GitHub Action, usando dados públicos do perfil e sendo versionado diretamente neste repositório.
+
+## Como trabalho
+- Transformo requisitos em interfaces e funcionalidades organizadas.
+- Busco manter código legível, validado e documentado.
+- Aprendo construindo, testando e aprimorando projetos reais.
 - Tenho interesse em colaborar, receber feedback e evoluir com uma equipe de desenvolvimento.
 
 ## Contato
-
 - **Portfólio:** [jaibsonmat.netlify.app](https://jaibsonmat.netlify.app/)
 - **LinkedIn:** [linkedin.com/in/jaibson-matias](https://www.linkedin.com/in/jaibson-matias/)
 - **E-mail:** [matiasjaibson@outlook.com](mailto:matiasjaibson@outlook.com)
