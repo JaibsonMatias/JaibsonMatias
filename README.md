@@ -21,7 +21,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 ## Stack e ferramentas
 
 ### Front-end
-<p><img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind" alt="HTML, CSS, JavaScript, React, Next.js, TypeScript e Tailwind CSS"></p>
+![HTML, CSS, JavaScript, React, Next.js, TypeScript e Tailwind CSS](https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind)
 
 - **Next.js 16 e React 19:** desenvolvimento de aplicações web e interfaces.
 - **TypeScript 5 e JavaScript:** tipagem, lógica e integração com serviços.
@@ -29,7 +29,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 - **Recharts 3:** gráficos e visualização de indicadores em dashboards.
 
 ### Back-end
-<p><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,c" alt="Java, Spring Boot, Node.js, Express, Python, PHP e C"></p>
+![Java, Spring Boot, Node.js, Express, Python, PHP e C](https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,c)
 
 - **Java e Spring Boot 3:** construção de APIs REST.
 - **Spring Data JPA e Hibernate:** persistência e mapeamento objeto-relacional.
@@ -41,13 +41,13 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 - **Python, PHP e C:** projetos de estudo e aplicações.
 
 ### Bancos de dados
-<p><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL e MySQL"></p>
+![PostgreSQL e MySQL](https://skillicons.dev/icons?i=postgres,mysql)
 
 - **PostgreSQL:** banco relacional utilizado na API de gestão da loja.
 - **MySQL:** utilizado em projetos com Node.js e Prisma.
 
 ### Qualidade, testes e ferramentas
-<p><img src="https://skillicons.dev/icons?i=git,github,maven" alt="Git, GitHub e Maven"></p>
+![Git, GitHub e Maven](https://skillicons.dev/icons?i=git,github,maven)
 
 - **Testes no front-end:** Node.js Test Runner e relatórios de cobertura.
 - **Testes no back-end:** Spring Boot Test e Testcontainers para testes com PostgreSQL.
