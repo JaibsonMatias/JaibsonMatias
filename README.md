@@ -57,9 +57,9 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 - **Node.js Test Runner:** testes automatizados dos serviços do front-end.
 - **Spring Boot Test:** testes automatizados da API.
-- **Testcontainers:** suporte a testes de integração com serviços reais, incluindo PostgreSQL.
+- **Testcontainers:** dependências disponíveis para estruturar testes com serviços reais; a suíte de integração atual da API utiliza H2.
 - **JaCoCo:** medição de cobertura de testes no back-end.
-- **Playwright:** testes end-to-end em ampliação nos fluxos de autenticação e navegação.
+- **Playwright:** testes end-to-end de autenticação, navegação, produtos e vendas, executados e validados no CI.
 - **Sentry e Spring Boot Actuator:** monitoramento e diagnóstico de aplicações.
 
 ### DevOps, CI/CD e segurança
@@ -69,18 +69,19 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 - **Git e GitHub:** versionamento, branches, revisão de código e Pull Requests.
 - **GitHub Actions:** automação de validações e pipelines de qualidade.
 - **CodeQL e Dependabot:** análise de segurança e acompanhamento de atualizações de dependências.
-- **Docker:** construção e configuração de imagens de aplicação.
-- **Kubernetes e Kustomize:** manifests de Deployment, Service, ConfigMap e armazenamento persistente em evolução nos PRs de infraestrutura.
-- **CI de qualidade:** execução de testes, lint, build e verificações de configuração.
+- **Docker:** imagens multi-stage da API e do dashboard, com builds validados no CI.
+- **Kubernetes e Kustomize:** manifests-base de Deployment e Service para API e dashboard, ConfigMap e PVC no backend, renderizados e validados no CI.
+- **CI de qualidade:** execução de testes, lint, build de produção, E2E, CodeQL, análise de dependências, validação Kustomize e build de imagens.
+- **Perfis de agentes GitHub Copilot:** nove perfis especializados documentados em cada repositório para desenvolvimento, testes, segurança, versionamento, DevOps, infraestrutura, plataformas, CI/CD e observabilidade.
 
-> Os itens de Docker/Kubernetes e a ampliação dos testes E2E estão sendo evoluídos em Pull Requests. A documentação distingue configurações propostas de serviços efetivamente implantados; não mantenho cluster ou runner próprio anunciado como produção.
+> Os manifests Kubernetes, os perfis de agentes e os fluxos de qualidade estão versionados na `main` e validados no CI. Isso não significa que exista cluster Kubernetes, runner próprio ou serviço de agentes 24/7 implantado em produção.
 
 ## Projetos selecionados
 
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Recharts, Sentry |
-| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação, validação, upload de imagens, documentação e exportação de relatórios. | Java 17, Spring Boot 3.4, Spring Security, JWT, JPA, PostgreSQL, Flyway, Apache POI |
+| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API e testes E2E. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Recharts, Playwright, Sentry, Docker |
+| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação, auditoria de operações, limite de requisições, migrações e manifests Kubernetes validados no CI. | Java 17, Spring Boot 3.4, Spring Security, JWT, JPA, PostgreSQL, Flyway, Apache POI, Docker |
 | [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
 | [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
 | [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
