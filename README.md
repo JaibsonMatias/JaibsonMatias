@@ -36,7 +36,8 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 - **Java 17 e Spring Boot 3.4:** construção de APIs REST.
 - **Spring Data JPA e Hibernate:** persistência e mapeamento objeto-relacional.
-- **Spring Security e JWT:** autenticação e controle de acesso.
+- **Spring Security e JWT (JJWT 0.13):** autenticação e controle de acesso.
+- **Tratamento padronizado de erros:** respostas JSON consistentes para validação, recursos não encontrados, conflitos, métodos não suportados e falhas internas, sem expor detalhes sensíveis.
 - **Maven:** gerenciamento de dependências e build.
 - **Springdoc OpenAPI:** documentação de APIs.
 - **Apache POI:** geração de relatórios e exportação para Excel.
@@ -55,9 +56,9 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ![Git, GitHub e Maven](https://skillicons.dev/icons?i=git,github,maven)
 
-- **Node.js Test Runner:** testes automatizados dos serviços do front-end.
+- **Node.js Test Runner:** testes automatizados dos serviços do front-end, incluindo contrato de erros da API e preservação da sessão em respostas `401` e `403`.
 - **Spring Boot Test:** testes automatizados da API.
-- **Testcontainers:** dependências disponíveis para estruturar testes com serviços reais; a suíte de integração atual da API utiliza H2.
+- **Testcontainers:** suporte a testes de integração com PostgreSQL em containers, além de testes isolados com H2.
 - **JaCoCo:** medição de cobertura de testes no back-end.
 - **Playwright:** testes end-to-end de autenticação, navegação, produtos e vendas, executados e validados no CI.
 - **Sentry e Spring Boot Actuator:** monitoramento e diagnóstico de aplicações.
@@ -71,8 +72,8 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 - **CodeQL e Dependabot:** análise de segurança e acompanhamento de atualizações de dependências.
 - **Docker:** imagens multi-stage da API e do dashboard, com builds validados no CI.
 - **Kubernetes e Kustomize:** manifests-base de Deployment e Service para API e dashboard, ConfigMap e PVC no backend, renderizados e validados no CI.
-- **CI de qualidade:** execução de testes, lint, build de produção, E2E, CodeQL, análise de dependências, validação Kustomize e build de imagens.
-- **Perfis de agentes GitHub Copilot:** nove perfis especializados documentados em cada repositório para desenvolvimento, testes, segurança, versionamento, DevOps, infraestrutura, plataformas, CI/CD e observabilidade.
+- **CI de qualidade:** execução de testes, cobertura, lint, build de produção, E2E, CodeQL, auditoria de dependências, validação Kustomize e build de imagens Docker.
+- **Perfis de agentes GitHub Copilot:** doze perfis especializados documentados no dashboard, cobrindo desenvolvimento, testes, segurança, GitHub, DevOps, infraestrutura, engenharia de plataforma, CI/CD, observabilidade, métricas, diagnóstico de erros e correção de erros. São instruções especializadas para apoiar o fluxo de trabalho, não serviços autônomos executados continuamente.
 
 > Os manifests Kubernetes, os perfis de agentes e os fluxos de qualidade estão versionados na `main` e validados no CI. Isso não significa que exista cluster Kubernetes, runner próprio ou serviço de agentes 24/7 implantado em produção.
 
@@ -80,8 +81,8 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API e testes E2E. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Recharts, Playwright, Sentry, Docker |
-| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação, auditoria de operações, limite de requisições, migrações e manifests Kubernetes validados no CI. | Java 17, Spring Boot 3.4, Spring Security, JWT, JPA, PostgreSQL, Flyway, Apache POI, Docker |
+| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API, tratamento padronizado de erros do back-end e testes E2E. | Next.js 16, React 19, TypeScript 5, Tailwind CSS 4, Recharts 3, Playwright, ESLint 9, Sentry 11, Docker |
+| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação JWT, validação, respostas de erro padronizadas, auditoria, limitação de requisições, controle de concorrência no estoque, migrações e manifests Kubernetes validados no CI. | Java 17, Spring Boot 3.4.4, Spring Security, JJWT 0.13, Spring Data JPA, Hibernate, PostgreSQL, Flyway, Springdoc OpenAPI, Apache POI 6, Sentry, Actuator, JaCoCo, Testcontainers, Docker |
 | [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
 | [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
 | [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
@@ -102,7 +103,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ## Atualmente estudando
 
-Aprofundamento em arquitetura de software, qualidade e automação de testes, segurança de aplicações, observabilidade, containers, Kubernetes e boas práticas de CI/CD. Também estudo Flutter.
+Aprofundamento em arquitetura de software, testes automatizados e de integração, segurança de aplicações, observabilidade, métricas, tratamento e diagnóstico de erros, containers, Kubernetes e práticas de CI/CD. Também estudo Flutter.
 
 ## Estatísticas do GitHub
 
