@@ -24,7 +24,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ![HTML, CSS, JavaScript, React, Next.js, TypeScript e Tailwind CSS](https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind)
 
-- **Next.js 16 e React 19:** aplicações web e interfaces responsivas.
+- **Next.js 16.5 e React 19.3:** aplicações web e interfaces responsivas.
 - **TypeScript 5 e JavaScript:** tipagem, lógica e integração com serviços.
 - **Tailwind CSS 4:** estilização e construção de layouts.
 - **Recharts 3:** gráficos e visualização de indicadores.
@@ -34,9 +34,9 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 ![Java, Spring Boot, Node.js, Express, Python, PHP e C](https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,c)
 
-- **Java 17 e Spring Boot 3.4:** construção de APIs REST.
+- **Java 17 e Spring Boot 3.4.13:** construção de APIs REST.
 - **Spring Data JPA e Hibernate:** persistência e mapeamento objeto-relacional.
-- **Spring Security e JWT (JJWT 0.13):** autenticação e controle de acesso.
+- **Spring Security e JWT (JJWT 0.13.0):** autenticação e controle de acesso.
 - **Tratamento padronizado de erros:** respostas JSON consistentes para validação, recursos não encontrados, conflitos, métodos não suportados e falhas internas, sem expor detalhes sensíveis.
 - **Maven:** gerenciamento de dependências e build.
 - **Springdoc OpenAPI:** documentação de APIs.
@@ -61,7 +61,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 - **Testcontainers:** suporte a testes de integração com PostgreSQL em containers, além de testes isolados com H2.
 - **JaCoCo:** medição de cobertura de testes no back-end.
 - **Playwright:** testes end-to-end de autenticação, navegação, produtos e vendas, executados e validados no CI.
-- **Sentry e Spring Boot Actuator:** monitoramento e diagnóstico de aplicações.
+- **Sentry 8.67 e Spring Boot Actuator:** monitoramento e diagnóstico de aplicações.
 
 ### DevOps, CI/CD e segurança
 
@@ -81,8 +81,8 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API, tratamento padronizado de erros do back-end e testes E2E. | Next.js 16, React 19, TypeScript 5, Tailwind CSS 4, Recharts 3, Playwright, ESLint 9, Sentry 11, Docker |
-| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação JWT, validação, respostas de erro padronizadas, auditoria, limitação de requisições, controle de concorrência no estoque, migrações e manifests Kubernetes validados no CI. | Java 17, Spring Boot 3.4.4, Spring Security, JJWT 0.13, Spring Data JPA, Hibernate, PostgreSQL, Flyway, Springdoc OpenAPI, Apache POI 6, Sentry, Actuator, JaCoCo, Testcontainers, Docker |
+| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API, tratamento padronizado de erros do back-end e testes E2E. | Next.js 16.5, React 19.3, TypeScript 5, Tailwind CSS 4, Recharts 3.11, Playwright 1.65, ESLint 9, Sentry 11, Docker |
+| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação JWT, validação, respostas de erro padronizadas, auditoria, limitação de requisições, controle de concorrência no estoque, migrações e manifests Kubernetes validados no CI. | Java 17, Spring Boot 3.4.13, Spring Security, JJWT 0.13.0, Spring Data JPA, Hibernate, PostgreSQL, Flyway, Springdoc OpenAPI, Apache POI 6.0, Sentry, Actuator, JaCoCo, Testcontainers, Docker |
 | [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
 | [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
 | [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
