@@ -137,44 +137,33 @@ Este gráfico é atualizado diariamente por uma GitHub Action, usando dados púb
 - **GitHub:** [github.com/JaibsonMatias](https://github.com/JaibsonMatias)
 
 
-## Projetos e tecnologias em evolução
+## Engenharia de plataforma e automação
 
-### DeskFlow — gestão de chamados
-
-[Repositório DeskFlow](https://github.com/JaibsonMatias/DeskFlow)
-
-Aplicação full stack para gestão de chamados, com interface React, serviços tipados, validação de dados, persistência e testes automatizados.
-
-- **Front-end:** React 19, TypeScript 5, Vite 6, Tailwind CSS 3 e Wouter.
-- **Back-end:** Node.js, Express 4, TypeScript e tRPC 11.
-- **Dados:** Drizzle ORM, Drizzle Kit e libSQL.
-- **Validação e experiência:** Zod, TanStack Query, SuperJSON, Recharts e Lucide React.
-- **Qualidade:** Vitest, TypeScript Compiler e pipeline com pnpm.
-- **Performance:** Lighthouse CI, análise de Core Web Vitals (LCP, CLS e TBT), medição do build e limites de tamanho dos bundles via GitHub Actions.
-
-As melhorias recentes de validação de SLA, atualização de indicadores e experiência de chamados estão em Pull Requests; ainda não são apresentadas como entregues na branch principal.
-
-### Monitoramento e automação de repositórios
+### Monitoramento de repositórios GitHub
 
 Desenvolvimento de uma solução para receber eventos do GitHub, validar webhooks e encaminhar eventos para automações de CI.
 
-- **Cloudflare Workers e JavaScript:** execução do serviço de recebimento de eventos.
-- **GitHub REST API e GitHub App:** integração com repositórios e permissões de instalação.
-- **JWT com RS256 e HMAC-SHA256:** autenticação da aplicação e validação da assinatura dos webhooks.
-- **GitHub Actions:** disparo e coordenação de workflows de auditoria, qualidade e monitoramento de performance.
-- **Monitoramento de performance:** execução de testes, build, análise de bundles e Lighthouse CI, com evidências armazenadas como artefatos.
-
-Os fluxos e monitores são desenvolvidos por Pull Requests e validados conforme os checks disponíveis em cada repositório. A existência de um workflow ou monitor não significa que todos os repositórios já estejam com todas as etapas integradas à branch principal.
-
+- **Cloudflare Workers e JavaScript:** serviço de recebimento e roteamento de eventos.
+- **GitHub App e API REST:** integração com repositórios e permissões de instalação.
+- **JWT RS256 e HMAC-SHA256:** autenticação da aplicação e validação da assinatura dos webhooks.
+- **GitHub Actions:** execução de auditoria, qualidade, testes e monitoramento de performance.
 
 ### Containers e Kubernetes
 
-Os projetos de loja também incluem preparação para implantação em contêineres e Kubernetes:
+Os projetos de loja e DeskFlow possuem preparação para execução em contêineres e Kubernetes:
 
-- **Docker:** construção e validação de imagens dos serviços.
-- **Kubernetes:** Deployments, Services, probes de saúde, limites e solicitações de recursos e políticas de segurança dos Pods.
+- **Docker:** imagens dos serviços com builds validados no CI.
+- **Kubernetes:** Deployments, Services, probes, requests/limits e controles de segurança dos Pods.
 - **Kustomize e kubectl:** composição, renderização e validação dos manifests.
-- **Persistência:** PersistentVolumeClaim para arquivos enviados pela API.
-- **CI:** validação dos manifests com `kubectl kustomize` nos workflows.
+- **k3d:** scripts de bootstrap para ambiente local, sem dependência de cloud paga.
+- **Persistência:** PVC para uploads do backend da loja e armazenamento local do DeskFlow.
+- **Escalabilidade:** HPA opcional no dashboard, condicionado ao Metrics Server; backend da loja e DeskFlow mantêm uma réplica até que persistência e concorrência permitam escala horizontal segura.
 
-Os manifests estão versionados nos repositórios do [backend da loja](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) e do [dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas). Eles são bases de implantação; não significam que um cluster de produção já tenha sido provisionado ou publicado.
+Os manifests e scripts estão versionados nos repositórios do [backend da loja](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend), [dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas) e [DeskFlow](https://github.com/JaibsonMatias/DeskFlow). O k3d é uma opção de desenvolvimento local: nenhum cluster cloud ou serviço pago foi provisionado.
+
+### Estado de produção
+
+- **DeskFlow:** funcionalidades de chamados, SLA, indicadores, histórico, monitoramento e índices de consulta integrados à branch principal. A autenticação OAuth de produção ainda precisa ser concluída antes de qualquer publicação pública.
+- **Loja de roupas:** backend e dashboard possuem smoke tests integrados, manifests Kubernetes e validações de qualidade, segurança e performance no CI.
+- **Monitor GitHub:** webhooks e automações de CI estão versionados e testados; cada workflow continua sujeito aos checks e permissões do respectivo repositório.
+
