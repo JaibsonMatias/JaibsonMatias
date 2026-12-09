@@ -48,8 +48,28 @@ jobs:
             echo '### Diretórios afetados/criados'
             printf '%s\n' "$changed" | awk -F/ 'NF > 1 {print $1}' | sort -u | sed 's/^/- `/' | sed 's/$/`/'
           } >> "$GITHUB_STEP_SUMMARY"
-          if printf '%s\n' "$changed" | grep -Eiq '(^|/)(\.env($|\.)|.*\.(pem|key|p12|pfx)$)|(^|/)(id_rsa|credentials\.json)$'; then
-            echo 'Arquivo potencialmente sensível detectado na alteração.' >&2
+          sensitive_files="$(printf '%s\n' "$changed" | grep -Ei '(^|/)(\.env($|\.)|.*\.(pem|key|p12|pfx)$)|(^|/)(id_rsa|credentials\.json)
+          test -s README.md
+
+      - name: Upload audit evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: repository-audit-${{ github.run_id }}
+          path: audit-changes.txt
+          retention-days: 30
+ | grep -Eiv '(^|/)\.env\.example
+          test -s README.md
+
+      - name: Upload audit evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: repository-audit-${{ github.run_id }}
+          path: audit-changes.txt
+          retention-days: 30
+ || true)"
+          if [[ -n "$sensitive_files" ]]; then
+            echo 'Arquivo potencialmente sensível detectado na alteração:' >&2
+            printf '%s\n' "$sensitive_files" >&2
             exit 1
           fi
           test -s README.md
