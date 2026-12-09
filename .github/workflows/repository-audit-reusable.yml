@@ -48,7 +48,24 @@ jobs:
             echo '### Diretórios afetados/criados'
             printf '%s\n' "$changed" | awk -F/ 'NF > 1 {print $1}' | sort -u | sed 's/^/- `/' | sed 's/$/`/'
           } >> "$GITHUB_STEP_SUMMARY"
-          if printf '%s\n' "$changed" | grep -Eiq '(^|/)(\.env($|\.)|.*\.(pem|key|p12|pfx)$)|(^|/)(id_rsa|credentials\.json)$'; then
+          is_sensitive_path() {
+            awk '
+              /(^|\/)\.env\.example$/ { next }
+              /(^|\/)\.env($|\.)|\.(pem|key|p12|pfx)$/ { found = 1 }
+              /(^|\/)(id_rsa|credentials\.json)$/ { found = 1 }
+              END { exit !found }
+            '
+          }
+
+          if printf '%s\n' '.env.example' | is_sensitive_path; then
+            echo 'Falha no teste: .env.example deve ser permitido.' >&2
+            exit 1
+          fi
+          if ! printf '%s\n' '.env' '.env.production' 'private.key' 'id_rsa' | is_sensitive_path; then
+            echo 'Falha no teste: arquivos de segredo devem ser bloqueados.' >&2
+            exit 1
+          fi
+          if printf '%s\n' "$changed" | is_sensitive_path; then
             echo 'Arquivo potencialmente sensível detectado na alteração.' >&2
             exit 1
           fi
