@@ -164,3 +164,16 @@ Desenvolvimento de uma solução para receber eventos do GitHub, validar webhook
 - **Monitoramento de performance:** execução de testes, build, análise de bundles e Lighthouse CI, com evidências armazenadas como artefatos.
 
 Os fluxos e monitores são desenvolvidos por Pull Requests e validados conforme os checks disponíveis em cada repositório. A existência de um workflow ou monitor não significa que todos os repositórios já estejam com todas as etapas integradas à branch principal.
+
+
+### Containers e Kubernetes
+
+Os projetos de loja também incluem preparação para implantação em contêineres e Kubernetes:
+
+- **Docker:** construção e validação de imagens dos serviços.
+- **Kubernetes:** Deployments, Services, probes de saúde, limites e solicitações de recursos e políticas de segurança dos Pods.
+- **Kustomize e kubectl:** composição, renderização e validação dos manifests.
+- **Persistência:** PersistentVolumeClaim para arquivos enviados pela API.
+- **CI:** validação dos manifests com `kubectl kustomize` nos workflows.
+
+Os manifests estão versionados nos repositórios do [backend da loja](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) e do [dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas). Eles são bases de implantação; não significam que um cluster de produção já tenha sido provisionado ou publicado.
