@@ -166,4 +166,3 @@ Os manifests e scripts estão versionados nos repositórios do [backend da loja]
 - **DeskFlow:** funcionalidades de chamados, SLA, indicadores, histórico, monitoramento e índices de consulta integrados à branch principal. A autenticação OAuth de produção ainda precisa ser concluída antes de qualquer publicação pública.
 - **Loja de roupas:** backend e dashboard possuem smoke tests integrados, manifests Kubernetes e validações de qualidade, segurança e performance no CI.
 - **Monitor GitHub:** webhooks e automações de CI estão versionados e testados; cada workflow continua sujeito aos checks e permissões do respectivo repositório.
-
