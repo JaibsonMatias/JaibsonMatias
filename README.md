@@ -134,3 +134,33 @@ Este gráfico é atualizado diariamente por uma GitHub Action, usando dados púb
 - **LinkedIn:** [linkedin.com/in/jaibson-matias](https://www.linkedin.com/in/jaibson-matias/)
 - **E-mail:** [matiasjaibson@outlook.com](mailto:matiasjaibson@outlook.com)
 - **GitHub:** [github.com/JaibsonMatias](https://github.com/JaibsonMatias)
+
+
+## Projetos e tecnologias em evolução
+
+### DeskFlow — gestão de chamados
+
+[Repositório DeskFlow](https://github.com/JaibsonMatias/DeskFlow)
+
+Aplicação full stack para gestão de chamados, com interface React, serviços tipados, validação de dados, persistência e testes automatizados.
+
+- **Front-end:** React 19, TypeScript 5, Vite 6, Tailwind CSS 3 e Wouter.
+- **Back-end:** Node.js, Express 4, TypeScript e tRPC 11.
+- **Dados:** Drizzle ORM, Drizzle Kit e libSQL.
+- **Validação e experiência:** Zod, TanStack Query, SuperJSON, Recharts e Lucide React.
+- **Qualidade:** Vitest, TypeScript Compiler e pipeline com pnpm.
+- **Performance:** Lighthouse CI, análise de Core Web Vitals (LCP, CLS e TBT), medição do build e limites de tamanho dos bundles via GitHub Actions.
+
+As melhorias recentes de validação de SLA, atualização de indicadores e experiência de chamados estão em Pull Requests; ainda não são apresentadas como entregues na branch principal.
+
+### Monitoramento e automação de repositórios
+
+Desenvolvimento de uma solução para receber eventos do GitHub, validar webhooks e encaminhar eventos para automações de CI.
+
+- **Cloudflare Workers e JavaScript:** execução do serviço de recebimento de eventos.
+- **GitHub REST API e GitHub App:** integração com repositórios e permissões de instalação.
+- **JWT com RS256 e HMAC-SHA256:** autenticação da aplicação e validação da assinatura dos webhooks.
+- **GitHub Actions:** disparo e coordenação de workflows de auditoria, qualidade e monitoramento de performance.
+- **Monitoramento de performance:** execução de testes, build, análise de bundles e Lighthouse CI, com evidências armazenadas como artefatos.
+
+Os fluxos e monitores são desenvolvidos por Pull Requests e validados conforme os checks disponíveis em cada repositório. A existência de um workflow ou monitor não significa que todos os repositórios já estejam com todas as etapas integradas à branch principal.
