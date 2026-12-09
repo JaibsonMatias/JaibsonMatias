@@ -159,7 +159,7 @@ Os projetos de loja e DeskFlow possuem preparação para execução em contêine
 - **Persistência:** PVC para uploads do backend da loja e armazenamento local do DeskFlow.
 - **Escalabilidade:** HPA opcional no dashboard, condicionado ao Metrics Server; backend da loja e DeskFlow mantêm uma réplica até que persistência e concorrência permitam escala horizontal segura.
 
-Os manifests e scripts estão versionados nos repositórios do [backend da loja](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend), [dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas) e [DeskFlow](https://github.com/JaibsonMatias/DeskFlow). O k3d é uma opção de desenvolvimento local: nenhum cluster cloud ou serviço pago foi provisionado.
+Os manifests e scripts estão versionados nos repositórios do [backend da loja](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend), [dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas) e [DeskFlow](https://github.com/JaibsonMatias/DeskFlow). Os três projetos compartilham o cluster k3d local `loja-roupas-local`, isolados por namespaces: `loja-roupas-local` para PostgreSQL/API/dashboard e `deskflow-local` para DeskFlow. Os acessos locais usam as portas 8080 (API), 3000 (dashboard) e 3001 (DeskFlow). Nenhum cluster cloud ou serviço pago foi provisionado.
 
 ### Estado de produção
 
