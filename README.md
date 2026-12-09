@@ -87,7 +87,7 @@ Também tenho experiência profissional anterior em Trade Marketing, que contrib
 | [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
 | [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
 | [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
-| [Jogo da velha](https://github.com/JaibsonMatias/Jogo-da-velha) | Aplicação full stack com servidor, persistência e estrutura de banco de dados. | Node.js, Express, Prisma e MySQL |
+| [Jogo da velha online](https://github.com/JaibsonMatias/Jogo-da-velha) | API para partidas multiplayer persistidas, com cadastro e login, JWT, controle de concorrência nas jogadas, validação de entradas, rate limiting e testes de integração com MySQL. | Node.js 22, Express 4, Prisma 6, MySQL 8, JWT, Node Test Runner |
 | [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Aplicação que consulta cotações por meio de uma API externa. | Python e PySimpleGUI |
 | [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar telas de cadastro e organização de fluxo. | Python e Tkinter |
 
