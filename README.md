@@ -1,133 +1,84 @@
 <h1 align="center">Olá, eu sou Jaibson Bezerra Matias</h1>
 
-<p align="center"><strong>Desenvolvedor web em formação · Análise e Desenvolvimento de Sistemas</strong></p>
-<p align="center">Desenvolvo aplicações web e soluções full stack, com foco em APIs REST, interfaces responsivas, integração de sistemas, qualidade de código e evolução contínua.</p>
+<p align="center"><strong>Desenvolvedor Web | Java · Spring Boot · React · Next.js · TypeScript</strong></p>
 
 <p align="center">
-  <a href="https://jaibsonmat.netlify.app/"><img src="https://img.shields.io/badge/Portfólio-online-0A66C2?style=for-the-badge" alt="Portfólio online"></a>
-  <a href="https://cardigitaljaibson.netlify.app/"><img src="https://img.shields.io/badge/Cartão%20digital-online-111827?style=for-the-badge" alt="Cartão digital online"></a>
-  <a href="https://www.linkedin.com/in/jaibson-matias/"><img src="https://img.shields.io/badge/LinkedIn-perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  Construo aplicações web e APIs REST, conectando interfaces, regras de negócio e bancos de dados.
+  Tenho foco em qualidade de código, testes automatizados, segurança e entrega contínua.
+</p>
+
+<p align="center">
+  <a href="https://jaibsonmat.netlify.app/"><img src="https://img.shields.io/badge/Portfólio-acessar-0A66C2?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/jaibson-matias/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:matiasjaibson@outlook.com"><img src="https://img.shields.io/badge/E--mail-contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor web em formação. Tenho interesse em oportunidades de estágio e posições júnior nas áreas de desenvolvimento web, back-end e full stack.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, com experiência prática no desenvolvimento de aplicações web, APIs e integrações full stack. Busco oportunidades de **estágio ou nível júnior** em desenvolvimento de software.
 
-Minha experiência prática inclui criação de interfaces responsivas, aplicações com Python, projetos em PHP e C, consumo e desenvolvimento de APIs e aplicações full stack. Nos projetos mais recentes, desenvolvo uma API REST em Java e Spring Boot integrada ao PostgreSQL e um dashboard em Next.js, React e TypeScript. Esses projetos envolvem autenticação e autorização, persistência de dados, validação, gestão de estoque e vendas, relatórios, testes automatizados e integração entre aplicações.
+Nos meus projetos, trabalho da interface ao banco de dados: desenho funcionalidades, implemento APIs REST, valido dados, integro serviços e automatizo testes e verificações de qualidade. Também trago experiência profissional anterior em Trade Marketing, que fortaleceu minha comunicação, organização e orientação a resultados.
 
-Também tenho experiência profissional anterior em Trade Marketing, que contribui para minha comunicação, organização e visão orientada a resultados. Sigo aprimorando minhas práticas de desenvolvimento, arquitetura, testes, segurança e entrega de software.
+## Projetos em destaque
 
-## Stack e ferramentas
+### [DeskFlow — Gestão de chamados e SLA](https://github.com/JaibsonMatias/DeskFlow)
 
-### Front-end
+Aplicação para organizar atendimentos de suporte, com abertura e triagem de chamados, prioridades, responsáveis, histórico, indicadores operacionais e acompanhamento de SLA.
 
-![HTML, CSS, JavaScript, React, Next.js, TypeScript e Tailwind CSS](https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind)
+- **Tecnologias:** React, TypeScript, Vite, Node.js, Express, tRPC, Drizzle ORM e SQLite/libSQL.
+- **Engenharia:** testes com Vitest, Docker, Kubernetes, Kustomize e ambiente local k3d.
+- **Qualidade:** type-check, testes, build, limites de bundle, Lighthouse CI, CodeQL e validação dos manifests.
+- **Status:** projeto em desenvolvimento. A autenticação OAuth de produção ainda está pendente; não está pronto para publicação pública.
 
-- **Next.js 16.5 e React 19.3:** aplicações web e interfaces responsivas.
-- **TypeScript 5 e JavaScript:** tipagem, lógica e integração com serviços.
-- **Tailwind CSS 4:** estilização e construção de layouts.
-- **Recharts 3:** gráficos e visualização de indicadores.
-- **ESLint:** análise estática e padronização do código.
+### [Sistema de Gestão de Loja — Dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas)
 
-### Back-end
+Dashboard web integrado à API da loja para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios.
 
-![Java, Spring Boot, Node.js, Express, Python, PHP e C](https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,c)
+- **Tecnologias:** Next.js, React, TypeScript, Tailwind CSS e Recharts.
+- **Qualidade:** testes automatizados, cobertura, ESLint, Playwright E2E e build de produção.
+- **Entrega:** Docker, GitHub Actions, CodeQL e manifests Kubernetes validados no CI.
 
-- **Java 17 e Spring Boot 3.4.13:** construção de APIs REST.
-- **Spring Data JPA e Hibernate:** persistência e mapeamento objeto-relacional.
-- **Spring Security e JWT (JJWT 0.13.0):** autenticação e controle de acesso.
-- **Tratamento padronizado de erros:** respostas JSON consistentes para validação, recursos não encontrados, conflitos, métodos não suportados e falhas internas, sem expor detalhes sensíveis.
-- **Maven:** gerenciamento de dependências e build.
-- **Springdoc OpenAPI:** documentação de APIs.
-- **Apache POI:** geração de relatórios e exportação para Excel.
-- **Node.js, Express e Prisma:** desenvolvimento de aplicações e serviços.
-- **Python, PHP e C:** projetos de estudo e aplicações.
+### [Sistema de Gestão de Loja — API REST](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend)
 
-### Bancos de dados
+API para operações de uma loja de roupas, incluindo produtos, categorias, marcas, clientes, fornecedores, vendas, movimentações de estoque e relatórios.
 
-![PostgreSQL e MySQL](https://skillicons.dev/icons?i=postgres,mysql)
+- **Tecnologias:** Java 17, Spring Boot 3.4, Spring Security, Spring Data JPA, Hibernate e PostgreSQL.
+- **Recursos:** autenticação JWT, validação, controle de estoque, auditoria, migrações Flyway, documentação OpenAPI e exportação Excel.
+- **Qualidade:** Maven, Spring Boot Test, Testcontainers, H2 e JaCoCo.
+- **Entrega:** Docker, Docker Compose, GitHub Actions e manifests Kubernetes.
 
-- **PostgreSQL:** banco relacional utilizado na API de gestão da loja.
-- **MySQL:** utilizado em projetos com Node.js e Prisma.
-- **Flyway:** controle de migrações do banco de dados.
+### Outros projetos
 
-### Testes, qualidade e observabilidade
+- [Monitor de repositórios GitHub](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) — automação de eventos e workflows com GitHub, Cloudflare Workers, webhooks e GitHub Actions.
+- [Cardigital](https://github.com/JaibsonMatias/cardigital) · [ver demonstração](https://cardigitaljaibson.netlify.app/) — cartão digital responsivo com links e contato.
+- [Portfólio pessoal](https://github.com/JaibsonMatias/Portifolio) · [ver site](https://jaibsonmat.netlify.app/) — apresentação profissional e projetos.
 
-![Git, GitHub e Maven](https://skillicons.dev/icons?i=git,github,maven)
+## Competências técnicas
 
-- **Node.js Test Runner:** testes automatizados dos serviços do front-end, incluindo contrato de erros da API e preservação da sessão em respostas `401` e `403`.
-- **Spring Boot Test:** testes automatizados da API.
-- **Testcontainers:** suporte a testes de integração com PostgreSQL em containers, além de testes isolados com H2.
-- **JaCoCo:** medição de cobertura de testes no back-end.
-- **Playwright:** testes end-to-end de autenticação, navegação, produtos e vendas, executados e validados no CI.
-- **Sentry 8.67 e Spring Boot Actuator:** monitoramento e diagnóstico de aplicações.
+| Área | Tecnologias e práticas |
+| --- | --- |
+| **Front-end** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| **Back-end** | Java, Spring Boot, Spring Security, Node.js, Express, Python, PHP |
+| **APIs e integração** | REST, tRPC, JWT, OpenAPI, integração front-end/back-end |
+| **Bancos de dados** | PostgreSQL, MySQL, SQLite, JPA/Hibernate, Prisma, Drizzle ORM, Flyway |
+| **Testes e qualidade** | JUnit/Spring Boot Test, Testcontainers, H2, JaCoCo, Vitest, Playwright, ESLint |
+| **DevOps e segurança** | Git, GitHub Actions, Docker, Kubernetes, k3d, Kustomize, CodeQL, Dependabot |
+| **Observabilidade** | Spring Boot Actuator, Sentry, métricas e diagnóstico de aplicações |
 
-### DevOps, CI/CD e segurança
+## Como aplico essas competências
 
-![Docker, Kubernetes e GitHub Actions](https://skillicons.dev/icons?i=docker,kubernetes,githubactions)
+- Desenvolvo funcionalidades completas, da interface à persistência de dados.
+- Organizo APIs e aplicações com separação de responsabilidades e validação de entradas.
+- Escrevo testes automatizados e verificações de integração para reduzir regressões.
+- Utilizo Git, branches e Pull Requests para organizar mudanças.
+- Automatizo build, testes, análise de segurança e validação de containers e manifests.
+- Documento decisões, limitações e instruções para execução local.
 
-- **Git e GitHub:** versionamento, branches, revisão de código e Pull Requests.
-- **GitHub Actions:** automação de validações e pipelines de qualidade.
-- **CodeQL e Dependabot:** análise de segurança e acompanhamento de atualizações de dependências.
-- **Docker:** imagens multi-stage da API e do dashboard, com builds validados no CI.
-- **Kubernetes e Kustomize:** manifests-base de Deployment e Service para API e dashboard, ConfigMap e PVC no backend, renderizados e validados no CI.
-- **CI de qualidade:** execução de testes, cobertura, lint, build de produção, E2E, CodeQL, auditoria de dependências, validação Kustomize e build de imagens Docker.
-- **Perfis de agentes GitHub Copilot:** doze perfis especializados documentados no dashboard, cobrindo desenvolvimento, testes, segurança, GitHub, DevOps, infraestrutura, engenharia de plataforma, CI/CD, observabilidade, métricas, diagnóstico de erros e correção de erros. São instruções especializadas para apoiar o fluxo de trabalho, não serviços autônomos executados continuamente.
+## Formação e desenvolvimento
 
-> Os manifests Kubernetes, os perfis de agentes e os fluxos de qualidade estão versionados na `main` e validados no CI. Isso não significa que exista cluster Kubernetes, runner próprio ou serviço de agentes 24/7 implantado em produção.
-
-## Projetos selecionados
-
-| Projeto | O que demonstra | Tecnologias |
-| --- | --- | --- |
-| [DeskFlow — Gestão de chamados e SLA](https://github.com/JaibsonMatias/DeskFlow) | Aplicação de suporte com chamados, prioridades, responsáveis, histórico, indicadores operacionais e acompanhamento de SLA. Inclui ambiente Kubernetes local com k3d, probes, métricas e controles de segurança; OAuth de produção ainda está pendente. | React 19, TypeScript, Vite, Express, tRPC, Drizzle ORM, SQLite, Vitest, Docker, Kubernetes, k3d, Kustomize |
-| [Dashboard da Loja de Roupas](https://github.com/JaibsonMatias/dashboard-loja-roupas) | Dashboard para gestão de produtos, clientes, fornecedores, vendas, estoque, indicadores e relatórios, com integração à API, tratamento padronizado de erros do back-end e testes E2E. | Next.js 16.5, React 19.3, TypeScript 5, Tailwind CSS 4, Recharts 3.11, Playwright 1.65, ESLint 9, Sentry 11, Docker |
-| [API da Loja de Roupas](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend) | API REST para gestão de produtos, clientes, fornecedores, vendas e estoque, com autenticação JWT, validação, respostas de erro padronizadas, auditoria, limitação de requisições, controle de concorrência no estoque, migrações e manifests Kubernetes validados no CI. | Java 17, Spring Boot 3.4.13, Spring Security, JJWT 0.13.0, Spring Data JPA, Hibernate, PostgreSQL, Flyway, Springdoc OpenAPI, Apache POI 6.0, Sentry, Actuator, JaCoCo, Testcontainers, Docker |
-| [Cardigital](https://github.com/JaibsonMatias/cardigital) · [demo online](https://cardigitaljaibson.netlify.app/) | Cartão digital profissional responsivo com contato rápido, QR Code e links profissionais. | HTML, CSS e JavaScript |
-| [Portfólio](https://github.com/JaibsonMatias/Portifolio) · [site online](https://jaibsonmat.netlify.app/) | Site profissional com apresentação, competências e trajetória. | HTML, CSS e JavaScript |
-| [Quina — Estatística e Palpites](https://github.com/JaibsonMatias/quina-estatistica-palpite) | Aplicação web para análise de resultados informados e geração de combinações de estudo. | HTML, CSS e JavaScript |
-| [Jogo da velha online](https://github.com/JaibsonMatias/Jogo-da-velha) | API para partidas multiplayer persistidas, com cadastro e login, JWT, controle de concorrência nas jogadas, validação de entradas, rate limiting e testes de integração com MySQL. | Node.js 22, Express 4, Prisma 6, MySQL 8, JWT, Node Test Runner |
-| [Sistema de cotação](https://github.com/JaibsonMatias/Sistema_cotacao_simples) | Aplicação que consulta cotações por meio de uma API externa. | Python e PySimpleGUI |
-| [Cadastro com interface](https://github.com/JaibsonMatias/Python_Cadastro_interface) | Interface gráfica para praticar telas de cadastro e organização de fluxo. | Python e Tkinter |
-
-## Práticas de desenvolvimento
-
-- Desenvolvimento e integração de APIs REST.
-- Organização de aplicações em camadas e separação de responsabilidades.
-- Autenticação, autorização e validação de dados.
-- Integração entre front-end, back-end e banco de dados relacional.
-- Testes automatizados, cobertura e análise estática.
-- Segurança de aplicações e atualização de dependências.
-- Versionamento com Git, branches e Pull Requests.
-- Documentação técnica, containers e fundamentos de orquestração.
-
-## Atualmente estudando
-
-Aprofundamento em arquitetura de software, testes automatizados e de integração, segurança de aplicações, observabilidade, métricas, tratamento e diagnóstico de erros, containers, Kubernetes e práticas de CI/CD. Também estudo Flutter.
-
-## Estatísticas do GitHub
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaibsonMatias&theme=tokyonight" alt="Estatísticas do GitHub de Jaibson Matias">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaibsonMatias&theme=tokyonight" alt="Linguagens dos repositórios de Jaibson Matias">
-</p>
-<p><img src="https://streak-stats.demolab.com?user=JaibsonMatias&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Jaibson Matias"></p>
-
-> Os cards são gerados por serviços externos e podem levar alguns minutos para refletir novas contribuições.
-
-### Gráfico personalizado de atividade
-
-![Métricas de contribuição, calendário anual, linguagens e atividade recente](./github-metrics.svg)
-
-Este gráfico é atualizado diariamente por uma GitHub Action, usando dados públicos do perfil e sendo versionado diretamente neste repositório.
-
-## Como trabalho
-
-- Transformo requisitos em interfaces e funcionalidades organizadas.
-- Busco manter código legível, validado e documentado.
-- Aprendo construindo, testando e aprimorando projetos reais.
-- Tenho interesse em colaborar, receber feedback e evoluir com uma equipe de desenvolvimento.
+- **Formação:** Análise e Desenvolvimento de Sistemas.
+- **Aprofundamento atual:** arquitetura de software, testes de integração, segurança, observabilidade, containers, Kubernetes e CI/CD.
+- **Interesses:** desenvolvimento back-end e full stack, engenharia de software e automação.
 
 ## Contato
 
@@ -136,33 +87,6 @@ Este gráfico é atualizado diariamente por uma GitHub Action, usando dados púb
 - **E-mail:** [matiasjaibson@outlook.com](mailto:matiasjaibson@outlook.com)
 - **GitHub:** [github.com/JaibsonMatias](https://github.com/JaibsonMatias)
 
+---
 
-## Engenharia de plataforma e automação
-
-### Monitoramento de repositórios GitHub
-
-Desenvolvimento de uma solução para receber eventos do GitHub, validar webhooks e encaminhar eventos para automações de CI.
-
-- **Cloudflare Workers e JavaScript:** serviço de recebimento e roteamento de eventos.
-- **GitHub App e API REST:** integração com repositórios e permissões de instalação.
-- **JWT RS256 e HMAC-SHA256:** autenticação da aplicação e validação da assinatura dos webhooks.
-- **GitHub Actions:** execução de auditoria, qualidade, testes e monitoramento de performance.
-
-### Containers e Kubernetes
-
-Os projetos de loja e DeskFlow possuem preparação para execução em contêineres e Kubernetes:
-
-- **Docker:** imagens dos serviços com builds validados no CI.
-- **Kubernetes:** Deployments, Services, probes, requests/limits e controles de segurança dos Pods.
-- **Kustomize e kubectl:** composição, renderização e validação dos manifests.
-- **k3d:** scripts de bootstrap para ambiente local, sem dependência de cloud paga.
-- **Persistência:** PVC para uploads do backend da loja e armazenamento local do DeskFlow.
-- **Escalabilidade:** HPA opcional no dashboard, condicionado ao Metrics Server; backend da loja e DeskFlow mantêm uma réplica até que persistência e concorrência permitam escala horizontal segura.
-
-Os manifests e scripts estão versionados nos repositórios do [backend da loja](https://github.com/JaibsonMatias/Projeto_Loja_De_Roupas_backend), [dashboard](https://github.com/JaibsonMatias/dashboard-loja-roupas) e [DeskFlow](https://github.com/JaibsonMatias/DeskFlow). Os três projetos compartilham o cluster k3d local `loja-roupas-local`, isolados por namespaces: `loja-roupas-local` para PostgreSQL/API/dashboard e `deskflow-local` para DeskFlow. Os acessos locais usam as portas 8080 (API), 3000 (dashboard) e 3001 (DeskFlow). Nenhum cluster cloud ou serviço pago foi provisionado.
-
-### Estado de produção
-
-- **DeskFlow:** funcionalidades de chamados, SLA, indicadores, histórico, monitoramento e índices de consulta integrados à branch principal. A autenticação OAuth de produção ainda precisa ser concluída antes de qualquer publicação pública.
-- **Loja de roupas:** backend e dashboard possuem smoke tests integrados, manifests Kubernetes e validações de qualidade, segurança e performance no CI.
-- **Monitor GitHub:** webhooks e automações de CI estão versionados e testados; cada workflow continua sujeito aos checks e permissões do respectivo repositório.
+<p align="center"><sub>Aberto a oportunidades, colaboração e troca de conhecimento em desenvolvimento de software.</sub></p>
